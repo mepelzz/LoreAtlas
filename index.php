@@ -64,7 +64,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         
         <div class="text-center mb-8">
             <h1 class="title">LORE ATLAS</h1>
-            <p class="subtitle">FASILITAS RISET ANOMALI</p>
+            <p class="subtitle">Temukan Duniamu..</p>
         </div>
 
         <?php if ($pesan_error): ?>

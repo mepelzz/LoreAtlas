@@ -25,7 +25,7 @@ CREATE TABLE IF NOT EXISTS `locations` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 -- Dumping data for table lore_atlas_db.locations: ~73 rows (approximately)
-INSERT INTO `locations` (`id_lokasi`, `nama_lokasi`, `deskripsi`, `is_locked`, `unlock_cost`) VALUES
+INSERT IGNORE INTO `locations` (`id_lokasi`, `nama_lokasi`, `deskripsi`, `is_locked`, `unlock_cost`) VALUES
 	('anward', 'Kerajaan Anward', 'Ibukota Archenland, kerajaan sekutu abadi Narnia di selatan yang dipimpin oleh keturunan Raja Lune.', 1, 350),
 	('aslans_camp', 'Markas Sang Singa', 'Tenda-tenda merah berjejer di padang rumput yang indah, tempat pasukan Aslan berkumpul sebelum pertempuran besar.', 0, 0),
 	('azkaban', 'Penjara Azkaban', 'Akses Terlarang! Penjara mengerikan di tengah lautan badai. Udara di sini membekukan, dijaga oleh Dementor yang perlahan mengisap setiap kenangan indah dari ingatanmu.', 1, 500),
@@ -131,12 +131,14 @@ CREATE TABLE IF NOT EXISTS `users` (
   UNIQUE KEY `username` (`username`)
 ) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
--- Dumping data for table lore_atlas_db.users: ~4 rows (approximately)
+-- Dumping data for table lore_atlas_db.users: ~6 rows (approximately)
 INSERT INTO `users` (`id`, `username`, `role`, `password`, `xp`, `created_at`) VALUES
 	(1, 'TestUser', 'member', '123', 4200, '2026-05-31 17:20:00'),
-	(2, 'lennn', 'member', '$2y$10$5TBJrnw.oo370lQPLgrqdeiqPc1yyCtLvvP0ZXl5IiluMzvlagpMK', 400, '2026-05-31 17:20:52'),
+	(2, 'lennn', 'member', '$2y$10$5TBJrnw.oo370lQPLgrqdeiqPc1yyCtLvvP0ZXl5IiluMzvlagpMK', 100010398, '2026-05-31 17:20:52'),
 	(3, 'tinn', 'member', '$2y$10$K2L2gpFGiYHKbA7dYNPYFO.wKe4V1qjE/RJm2ku1VoJJyODCQGixO', 50, '2026-06-01 18:35:57'),
-	(5, 'Justin', 'admin', '$2y$10$3oawSBry0t1I1wSv67X0Ze4atZErhpisT7K1CotciMMEX1tpQLXre', 0, '2026-06-05 05:12:16');
+	(5, 'Justin', 'admin', '$2y$10$3oawSBry0t1I1wSv67X0Ze4atZErhpisT7K1CotciMMEX1tpQLXre', 0, '2026-06-05 05:12:16'),
+	(6, 'Samuel', 'admin', '$2y$10$XB.A3XwRcPGhNHxQruhY0./0lZDOgCuanxGU483MWlfpC9etxz5c6', 0, '2026-06-05 16:42:32'),
+	(7, 'Manuel', 'admin', '$2y$10$PfddNIYuGaEJpjAWocL.guL6UoqDvlNQVVZ9EQnWGF5Qdx0.7Qx4C', 0, '2026-06-05 16:42:42');
 
 -- Dumping structure for table lore_atlas_db.user_unlocked_locations
 CREATE TABLE IF NOT EXISTS `user_unlocked_locations` (

@@ -352,10 +352,10 @@ function isUnlocked(regionId) {
 
                 if (window.renderLoreList) window.renderLoreList(null);
 
-                const costDB = data.unlock_cost || data.unlockCost; // Amankan dua versi penulisan
+                const costDB = data.unlock_cost || data.unlockCost || 0; // Amankan dua versi penulisan
                 if (costDB !== undefined && costDB > 0) {
                 unlockContainer.classList.remove('hidden');
-                costSpan.innerText = costDB;
+                document.getElementById('unlock-cost').innerText = costDB;
 }
             } else {
                 // Area terbuka

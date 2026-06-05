@@ -33,8 +33,7 @@ if (!isset($_SESSION['user_id'])) {
                     <?php endif; ?>
                 </div>
                 <h3>Samuel Rudolf</h3>
-                <p class="role">Project Chairman</p>
-                <p class="desc">Mengoordinasikan keseluruhan manajemen proyek, memastikan setiap komponen fasilitas berjalan sesuai standar prosedur dan target operasional.</p>
+                <p class="role">Backend Developer</p>
             </div>
 
             <div class="team-card">
@@ -48,7 +47,6 @@ if (!isset($_SESSION['user_id'])) {
                 </div>
                 <h3>Justin Aldefa Lengkong Wenur</h3>
                 <p class="role">Lead Developer</p>
-                <p class="desc">Informatics Student (UNSRAT). Berfokus pada perancangan arsitektur sistem, integrasi teknologi AI, serta pengembangan alur logika utama fasilitas anomali.</p>
             </div>
 
             <div class="team-card">
@@ -61,8 +59,7 @@ if (!isset($_SESSION['user_id'])) {
                     <?php endif; ?>
                 </div>
                 <h3>Manuel Lasut</h3>
-                <p class="role">System Tester</p>
-                <p class="desc">Bertanggung jawab atas pengujian stabilitas (Quality Assurance) dan pencarian celah anomali atau bug di dalam sistem interaktif.</p>
+                <p class="role">UI/UX Designer</p>
             </div>
 
         </div>

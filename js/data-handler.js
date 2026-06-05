@@ -1,7 +1,7 @@
 let locationData = {};
 let locationDataReady = false;
 
-fetch('get_locations.php')
+fetch('get_locations.php', { credentials: 'same-origin' })
     .then(response => {
         if (!response.ok) throw new Error('Gagal fetch get_locations.php');
         return response.json();
